@@ -1,0 +1,4 @@
+# Libraries the game needs to run.
+# Install with:  pip install -r requirements.txt
+pandas>=2.2       # statistics (Module 8)
+streamlit>=1.40   # web version (Module 9)

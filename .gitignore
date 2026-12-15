@@ -1,0 +1,28 @@
+# Virtual environment (Module 0)
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local game data: databases and save files are data, not code (Modules 6-7)
+*.db
+saves/
+
+# Test and tool caches (Modules 5 and 10)
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit secrets (Module 9): never commit secrets
+.streamlit/secrets.toml
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
